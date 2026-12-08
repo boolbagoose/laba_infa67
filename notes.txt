@@ -1,3 +1,5 @@
 ya lublu BREAKCORE
 hitman luchshaya igra
 SHU PUEHR "LEGENDY DREVNEGO KITAYA"
+
+Записано в ветке feature-notes и закоммитьте.
