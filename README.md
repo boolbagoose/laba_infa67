@@ -1,4 +1,5 @@
-ADDED THROUGH FEATURE-A
+
+ВЕРСИЯ А И В ОБЪЕДИНЕНЫ
 
 GURGEN INPUT
 
